@@ -1,0 +1,31 @@
+/* ===== CSS Custom Properties ===== */
+:root {
+  --bg: #0a1628;
+  --surface: #112240;
+  --surface-alt: #1a2f52;
+  --accent: #4fc3f7;
+  --color-correct: #66bb6a;
+  --color-wrong: #ef5350;
+  --text-primary: #e8eaf6;
+  --text-secondary: #b0bec5;
+  --text-muted: #607d8b;
+}
+
+/* ===== Reset & Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

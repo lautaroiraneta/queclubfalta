@@ -1,0 +1,67 @@
+.game {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 0;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    background: var(--surface);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  &__round {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    min-width: 100px;
+  }
+
+  &__errors {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-wrong);
+    min-width: 100px;
+    text-align: right;
+  }
+
+  &__grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 6px;
+    padding: 24px;
+    max-width: 980px;
+    width: 100%;
+    margin: 0 auto;
+    overflow: visible;
+
+    @media (max-width: 600px) {
+      grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+      gap: 5px;
+      padding: 18px;
+    }
+
+    @media (max-width: 380px) {
+      grid-template-columns: repeat(auto-fill, minmax(62px, 1fr));
+      gap: 4px;
+      padding: 14px;
+    }
+  }
+
+  &__footer {
+    padding: 16px 20px;
+    display: flex;
+    justify-content: center;
+    background: var(--surface);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    position: sticky;
+    bottom: 0;
+  }
+}
